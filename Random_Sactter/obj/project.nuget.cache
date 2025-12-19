@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "xkVhX/uFNHw=",
+  "success": true,
+  "projectFilePath": "E:\\Random_Sactter\\Random_Sactter.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\용하\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512",
+    "C:\\Users\\용하\\.nuget\\packages\\zstdsharp.port\\0.8.5\\zstdsharp.port.0.8.5.nupkg.sha512"
+  ],
+  "logs": []
+}
